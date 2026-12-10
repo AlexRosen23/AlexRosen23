@@ -14,13 +14,13 @@ Most of my work connects through **[The Constellation](https://github.com/AlexRo
 
 ## By the numbers
 
-| Projects | Git commits | Measured Claude Code session time | Illustrative conventional-development effort |
+| Repositories | Git commits | Merged pull requests | Estimated conventional effort |
 |:--|:--|:--|:--|
-| **~40** | **~2,700** | **~177 hours** | **~1,000–3,000 hours** |
+| **112** | **9,400+** | **2,900+** | **~16 developer-years** (22,000–42,000 hours) |
 
-*Snapshot of work since October 2026. The first three numbers are project/activity counts; the final figure is a rough scope-based estimate, assuming 25–75 hours of conventional solo development per project. It is **not measured time saved**, and the 177 hours reflect measured Claude Code sessions—not all human planning, review, or testing time. Project maturity and complexity vary.*
+*The first three are counted from GitHub and local git on 10 December 2026, for work since October 2026. The last is an **estimate, not measured time**: an outside AI review of every repository's documentation, judging how long a mid-level full-time developer without AI coding agents would need to recreate what is implemented. It discounts duplicated work, third-party code and generated assets, and did not run every app or count source lines. Repositories include small labs and tooling as well as large systems; maturity varies.*
 
-> **About private repositories:** Many projects remain private while I refine their architecture, tests, security boundaries, and integrations. Their READMEs describe purpose, stack, setup, and measured development activity. I'm happy to discuss the work and provide access when appropriate. Four are public with full write-ups: [Morrowglass Model Foundry](https://github.com/AlexRosen23/morrowglass-model-foundry), [The Inkfall Vault](https://github.com/AlexRosen23/inkfall-vault), [Spectral Canary Works](https://github.com/AlexRosen23/spectral-canary-works) and [Engineering case studies](https://github.com/AlexRosen23/engineering-case-studies).
+> **About private repositories:** Many projects remain private while I refine their architecture, tests, security boundaries, and integrations. Their READMEs describe purpose, stack, setup, and measured development activity. I'm happy to discuss the work and provide access when appropriate. Six are public with full write-ups: [Morrowglass Model Foundry](https://github.com/AlexRosen23/morrowglass-model-foundry), [The Inkfall Vault](https://github.com/AlexRosen23/inkfall-vault), [Spectral Canary Works](https://github.com/AlexRosen23/spectral-canary-works), [Paper Tiger Compiler Works](https://github.com/AlexRosen23/paper-tiger-compiler-works), [Impossible Compiler Works](https://github.com/AlexRosen23/impossible-compiler-works) and [Engineering case studies](https://github.com/AlexRosen23/engineering-case-studies).
 
 ## Flagship: The Constellation
 
@@ -31,7 +31,15 @@ Most of my work connects through **[The Constellation](https://github.com/AlexRo
 A local-first 3D command center that represents projects as worlds, connects engineering workflows, and shows where Claude Code and other coding agents are working. It brings together visualization, orchestration, project telemetry, and navigation without requiring each project to give up its own repository or runtime.
 
 **Stack:** TypeScript · React Three Fiber · Node.js · SQLite  
-**Repository activity:** 1,700+ commits · 355 merged PRs · 446 unit/integration test files and 133 end-to-end specs
+**Repository activity:** 2,600+ commits · 600 merged PRs · 616 unit/integration test files and 188 end-to-end specs
+
+## Recent focus
+
+| Project | What it is |
+|---|---|
+| **OBELISK** | A local AI lab and desktop assistant on a Mac mini, being coached toward five capabilities (building software, scheduling sub-agents, browser use, email and research, long conversations) and judged on a fixed 25-task real-work battery: a change merges only if it beats the control in repeated runs. It also trains **Bedrock**, a small language model from scratch, continuously on the same machine |
+| **JARVIS** | A voice-first Mac assistant with an ESP32-P4 wall terminal: Mac tasks by voice, and a rule that it never speaks first |
+| **Prowarden** | A signed review trail for AI-assisted work, with an outbound secret guard; runs on macOS and Windows |
 
 ## Selected projects
 
@@ -69,6 +77,8 @@ These are a few of the systems that best represent what I'm building:
 | [Morrowglass Model Foundry](https://github.com/AlexRosen23/morrowglass-model-foundry) | Decoder-only Transformer from scratch in PyTorch, baselines, pre-registered ablations and a locked test split; every number read from a saved run (public) |
 | [The Inkfall Vault](https://github.com/AlexRosen23/inkfall-vault) | Permission-aware evidence workbench: cited answers or abstention over fictional documents, two-person approval for briefs; runs on CPU (public) |
 | [Spectral Canary Works](https://github.com/AlexRosen23/spectral-canary-works) | Release and rollback lab for ML models and an LLM prompt lane, with every decision in a hash-chained audit log (public) |
+| [Paper Tiger Compiler Works](https://github.com/AlexRosen23/paper-tiger-compiler-works) | FOLIO, a small typed diagram language with a real compiler, optimizer, bytecode VM, independent reference interpreter, debugger and browser IDE (public) |
+| [Impossible Compiler Works](https://github.com/AlexRosen23/impossible-compiler-works) | Visual formal-methods lab: BFS model checking, shortest counterexamples, fairness-aware liveness and TLC cross-checks (public) |
 | [Iron Signal](https://github.com/AlexRosen23/iron-signal) | Predictive maintenance on NASA's simulated C-MAPSS turbofan data: DuckDB + dbt pipeline, remaining-useful-life models behind validation gates, drift replay |
 
 ### Generative maker tools
