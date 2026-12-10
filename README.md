@@ -14,11 +14,11 @@ Most of my work connects through **[The Constellation](https://github.com/AlexRo
 
 ## By the numbers
 
-| Repositories | Git commits | Merged pull requests | Public repositories |
+| Repositories | Git commits | Merged pull requests | Estimated conventional effort |
 |:--|:--|:--|:--|
-| **112** | **9,400+** | **2,900+** | **11** |
+| **112** | **9,400+** | **2,900+** | **~16 developer-years** (22,000–42,000 hours) |
 
-*Counted on 10 December 2026 from GitHub and local git, for work since October 2026. Repositories include small labs and tooling as well as large systems; maturity and complexity vary.*
+*The first three are counted from GitHub and local git on 10 December 2026, for work since October 2026. The last is an **estimate, not measured time**: an outside AI review of every repository's documentation, judging how long a mid-level full-time developer without AI coding agents would need to recreate what is implemented. It discounts duplicated work, third-party code and generated assets, and did not run every app or count source lines. Repositories include small labs and tooling as well as large systems; maturity varies.*
 
 > **About private repositories:** Many projects remain private while I refine their architecture, tests, security boundaries, and integrations. Their READMEs describe purpose, stack, setup, and measured development activity. I'm happy to discuss the work and provide access when appropriate. Six are public with full write-ups: [Morrowglass Model Foundry](https://github.com/AlexRosen23/morrowglass-model-foundry), [The Inkfall Vault](https://github.com/AlexRosen23/inkfall-vault), [Spectral Canary Works](https://github.com/AlexRosen23/spectral-canary-works), [Paper Tiger Compiler Works](https://github.com/AlexRosen23/paper-tiger-compiler-works), [Impossible Compiler Works](https://github.com/AlexRosen23/impossible-compiler-works) and [Engineering case studies](https://github.com/AlexRosen23/engineering-case-studies).
 
